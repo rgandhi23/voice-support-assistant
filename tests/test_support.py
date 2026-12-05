@@ -12,6 +12,10 @@ class SupportTests(unittest.TestCase):
         self.assertIsNone(retrieve("Where is my dog?"))
         self.assertEqual(draft("Where is my dog?")["mode"], "handoff")
 
+    def test_ambiguous_refund_does_not_get_duplicate_charge_article(self):
+        self.assertIsNone(retrieve("What is the refund policy?"))
+        self.assertEqual(draft("What is the refund policy?")["mode"], "handoff")
+
     def test_draft_is_grounded_without_key(self):
         with patch.dict(os.environ, {}, clear=True):
             result = draft("Forgot my password")
