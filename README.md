@@ -1,6 +1,6 @@
 # Voice Support Assistant
 
-A browser voice interface backed by a support API. Speak a question, see the transcript, inspect the knowledge article used, and hear a proposed answer. Replies are drafts; the user explicitly approves them before any simulated support action.
+A browser voice interface backed by a support API. Speak a question, see the transcript, inspect the knowledge article used, and hear a proposed answer. Replies are informational drafts; this prototype performs no support actions.
 
 ## Run
 
