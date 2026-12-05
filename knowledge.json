@@ -1,0 +1,5 @@
+[
+  {"id":"billing-01","title":"Duplicate charge","keywords":["duplicate","charged twice","refund","billed twice"],"answer":"If you see a duplicate charge, collect the two transaction dates and amounts and contact billing support. Do not share your full card number."},
+  {"id":"account-01","title":"Account recovery","keywords":["password","login","sign in","account access"],"answer":"Use the password reset link on the sign-in page. If it does not work, contact account support through the official help channel."},
+  {"id":"service-01","title":"Service outage","keywords":["down","outage","unavailable","service"],"answer":"Check the official status page for a known incident. If none is posted, collect the time and error message and contact support."}
+]
